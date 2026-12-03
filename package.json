@@ -1,0 +1,31 @@
+{
+  "name": "dm-engine-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-Powered D&D Campaign Orchestrator — Netlify Serverless Edition",
+  "engines": {
+    "node": ">=20.12.2"
+  },
+  "scripts": {
+    "dev": "netlify dev",
+    "db:init": "netlify database init --yes",
+    "db:apply": "netlify database migrations apply",
+    "db:status": "netlify database status",
+    "typecheck": "tsc --noEmit",
+    "deploy:preview": "netlify deploy",
+    "deploy:prod": "netlify deploy --prod"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@netlify/database": "latest",
+    "@netlify/functions": "^6.1.1",
+    "bcryptjs": "^2.4.3",
+    "jose": "^5.9.6"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.2"
+  }
+}
